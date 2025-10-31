@@ -4,6 +4,6 @@
     - Database tables
     - Configuration
     - Restrict access
-* [Usage](https://github.com/kjtu228-uky/SLAM/wiki/Manage-Platforms)
+* [Manage Platforms](https://github.com/kjtu228-uky/SLAM/wiki/Manage-Platforms)
     - Manage tool consumers
     - Dynamic Registration
