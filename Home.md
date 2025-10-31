@@ -1,5 +1,5 @@
 * [System requirements](https://github.com/kjtu228-uky/SLAM/wiki/System-Requirements)
-* [Installation](https://github.com/kylejtuck/Basic-LTI-PHP/wiki/Installation)
+* [Installation](https://github.com/kjtu228-uky/SLAM/wiki/Installation)
     - PHP source files
     - Database tables
     - Configuration
