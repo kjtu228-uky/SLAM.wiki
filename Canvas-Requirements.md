@@ -18,3 +18,7 @@ SLAM requires a user account in Canvas that can add and remove LTI apps from cou
     1. Navigate to a course and enable SLAM in the course Navigation
     2. Select SLAM from the course menu
     3. Click Authorize
+
+To use Dynamic Registration in Canvas, use the following URL.
+
+`<app_path>/connect.php`
