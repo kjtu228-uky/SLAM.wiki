@@ -2,7 +2,7 @@ SLAM requires a user account in Canvas that can add and remove LTI apps from cou
 
 1. As a Canvas Admin, navigate to the People section of the root account
 2. Create a new user
-    a. Full Name: Self-service LTI App Manager
-    b. Configure the user's Email, SIS ID, and Login ID
-    c. Notification of account creation is optional
+    1. Full Name: Self-service LTI App Manager
+    2. Configure the user's Email, SIS ID, and Login ID
+    3. Notification of account creation is optional
 
