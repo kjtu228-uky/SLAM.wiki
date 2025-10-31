@@ -1,3 +1,11 @@
+## Dynamic Registration in Canvas
+
+To use Dynamic Registration to add SLAM to Canvas, use the following URL.
+
+`<app_path>/connect.php`
+
+## SLAM User in Canvas
+
 SLAM requires a user account in Canvas that can add and remove LTI apps from courses.
 
 1. Create the SLAM user
@@ -18,7 +26,3 @@ SLAM requires a user account in Canvas that can add and remove LTI apps from cou
     1. Navigate to a course and enable SLAM in the course Navigation
     2. Select SLAM from the course menu
     3. Click Authorize
-
-To use Dynamic Registration in Canvas, use the following URL.
-
-`<app_path>/connect.php`
