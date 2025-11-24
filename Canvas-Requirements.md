@@ -1,8 +1,40 @@
 ## Dynamic Registration in Canvas
 
-To use Dynamic Registration to add SLAM to Canvas, use the following URL.
+SLAM supports Dynamic Registration in Canvas. Login to Canvas as a root admin and navigate to Admin > Developer Keys. Click on **+ Developer Key**, then choose **+ LTI Registration**.
+
+The format for the Dynamic Registration Url is:
 
 `<app_path>/connect.php`
+
+Click **Continue**, then **Continue** again. You should see confirmation that SLAM was added. Click **Close**.
+
+Canvas will continue with additional pages confirming the data to share and Placements detail. Click **Enable & Close**.
+
+## API Key ##
+
+SLAM uses the Canvas API to makes changes to the availability of LTI apps within a course. On the Developer Keys page, click on **+ Developer Key** and choose **+ API Key**.
+
+Key Name: SLAM 1.3 API
+Owner Email: Enter the email address of the person who will be responsible for administering SLAM.
+Redirect URIs: `<app_path>/oauth2response.php`
+Icon URL: `<app_path>/images/icon50.png`
+Enforce Scopes: Enabled
+
+Search for "lti" and click the checkbox next to "LTI Registrations". (Note: probably need others, and fewer specific ones from this group, but this is a starting point)
+
+Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
+
+## Enable and configure the platform ##
+
+Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Developer Key added in Canvas and click the pencil icon on the right to edit the entry. Click the checkbox next to **Enabled**.
+
+In the Properties text area, you will need to add the following values:
+
+`api_url=<URL to your Canvas instance>
+TOOL_ADMINS=<Canvas login for the user that will manage the selectable tools> 
+api_user_id=<Canvas login for the API user - see next section>
+api_client_id=<Client ID from Canvas for SLAM 1.3 API>
+api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
 
 ## SLAM User in Canvas
 
