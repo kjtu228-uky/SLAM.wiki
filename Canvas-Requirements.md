@@ -30,11 +30,11 @@ Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Deve
 
 In the Properties text area, you will need to add the following values:
 
-`api_url=<URL to your Canvas instance>
-TOOL_ADMINS=<Canvas login for the user that will manage the selectable tools> 
-api_user_id=<Canvas login for the API user - see next section>
-api_client_id=<Client ID from Canvas for SLAM 1.3 API>
-api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
+`api_url=<URL to your Canvas instance>`
+`TOOL_ADMINS=<Canvas login for the user that will manage the selectable tools>`
+`api_user_id=<Canvas login for the API user - see next section>`
+`api_client_id=<Client ID from Canvas for SLAM 1.3 API>`
+`api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
 
 ## SLAM User in Canvas
 
