@@ -16,11 +16,15 @@ Make note of (copy) the number under the Details column for SLAM. You will need 
 
 SLAM uses the Canvas API to makes changes to the availability of LTI apps within a course. On the Developer Keys page, click on **+ Developer Key** and choose **+ API Key**.
 
-`Key Name: SLAM 1.3 API
-Owner Email: Enter the email address of the person who will be responsible for administering SLAM.
-Redirect URIs: <app_path>/oauth2response.php
-Icon URL: <app_path>/images/icon50.png
-Enforce Scopes: Enabled`
+`Key Name: SLAM 1.3 API`
+
+`Owner Email: Enter the email address of the person who will be responsible for administering SLAM.`
+
+`Redirect URIs: <app_path>/oauth2response.php`
+
+`Icon URL: <app_path>/images/icon50.png`
+
+`Enforce Scopes: Enabled`
 
 Search for "lti" and click the checkbox next to "LTI Registrations". (Note: probably need others, and fewer specific ones from this group, but this is a starting point)
 
