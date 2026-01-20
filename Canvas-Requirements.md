@@ -1,20 +1,28 @@
 ## Dynamic Registration in Canvas
 
-SLAM supports Dynamic Registration in Canvas. Login to Canvas as a root admin and navigate to Admin > Developer Keys. Click on **+ Developer Key**, then choose **+ LTI Registration**.
+SLAM supports Dynamic Registration in Canvas. Login to Canvas as a root admin and navigate to Admin > Apps. Click on **Install a New App**. The **LTI Version** is 1.3 and the **Install Method** is Dynamic Registration.
 
-The format for the Dynamic Registration Url is:
+The format for the Dynamic Registration URL is:
 
 `<app_path>/connect.php`
 
-Click **Continue**, then **Continue** again. You should see confirmation that SLAM was added. Click **Close**.
+Click **Next**. Confirm and read the app details, then click **Continue**. You should see a confirmation that the tool registration was successful. If there is an issue during installation, review the error and check the logs. Click **Close** to continue.
 
-Canvas will continue with additional pages confirming the data to share and Placements detail. Click **Enable & Close**.
+Confirm the requested permissions and click **Next**. Confirm the Data Sharing settings and click **Next**.
 
-Make note of (copy) the number under the Details column for SLAM. You will need this number later. This is the Client ID.
+The Placements modal lets you change whether the SLAM Course Navigation placement is hidden by default. Click **Next**.
+
+The Nickname modal lets you change the administrative nickname and placement text for SLAM. Click **Next**.
+
+Review the Tool Icon URL. It should be `<app_path>/images/icon50.png`.
+
+The final modal will give you a final opportunity to change the above settings. Click **Install App** when ready.
+
+You may need to change the app to Available by clicking the pencil icon next to the "Add Exception" button.
 
 ## API Key
 
-SLAM uses the Canvas API to makes changes to the availability of LTI apps within a course. On the Developer Keys page, click on **+ Developer Key** and choose **+ API Key**.
+SLAM uses the Canvas API to makes changes to the availability of LTI apps within a course. Navigate to Admin > Developer Keys page, click on **+ Developer Key** and choose **+ API Key**.
 
 `Key Name: SLAM 1.3 API`
 
@@ -36,9 +44,9 @@ Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Deve
 
 In the Properties text area, you will need to add the following values:
 
-`api_url=<URL to your Canvas instance>`
+`tool_admins=<Canvas logins for the users that will manage the selectable tools (comma separated)>`
 
-`TOOL_ADMINS=<Canvas login for the user that will manage the selectable tools>`
+`api_url=<URL to your Canvas instance>`
 
 `api_user_id=<Canvas login for the API user - see next section>`
 
@@ -46,11 +54,7 @@ In the Properties text area, you will need to add the following values:
 
 `api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
 
-## Install SLAM LTI App
-
-The SLAM LTI app needs to be installed (presumably at the root level) so that users can use it to add other tools.
-
-Login to Canvas as a root admin and navigate to Admin > Settings > Apps. Click on **View App Configurations**. Click **+ App**. For _Configuration Type_, choose "By Client ID". Enter/paste the number from the earlier Dynamic Registration step.
+Click the **Update platform** button to save these changes.
 
 ## SLAM User in Canvas
 
