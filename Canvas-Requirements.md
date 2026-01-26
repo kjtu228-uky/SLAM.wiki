@@ -1,6 +1,6 @@
 ## Dynamic Registration in Canvas
 
-SLAM supports Dynamic Registration in Canvas. Login to Canvas as a root admin and navigate to Admin > Apps. Click on the Manage tab, then **Install a New App**. The **LTI Version** is 1.3 and the **Install Method** is Dynamic Registration.
+SLAM supports Dynamic Registration in Canvas. Login to Canvas as a root admin and navigate to Admin > Apps. Click on the **Manage** tab, then **Install a New App**. The **LTI Version** is 1.3 and the **Install Method** is Dynamic Registration.
 
 The format for the Dynamic Registration URL is:
 
