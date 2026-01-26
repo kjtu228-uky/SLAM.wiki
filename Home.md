@@ -4,7 +4,7 @@
     - Database tables
     - Configuration
     - Restrict access
+* [Canvas Setup](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements)
 * [Manage Platforms](https://github.com/kjtu228-uky/SLAM/wiki/Manage-Platforms)
     - Manage tool consumers
     - Dynamic Registration
-* [Canvas Requirements](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements)
