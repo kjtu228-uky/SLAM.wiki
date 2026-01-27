@@ -73,6 +73,10 @@ This table describes the other available fields.
 | Access token URL | The platform's Access Token service endpoint |
 | Public key | The platform's public key in PEM format |
 | JSON webkey URL (jku) | The platform's endpoint for retrieving its public keys |
+| Enable From | Date/time from which launch requests for this consumer key will be accepted (e.g. 1-Jul-2020 00:00) |
+| Enable Until | Date/time until which launch requests for this consumer key will be accepted (e.g. 31-Jul-2020 23:59) |
+| Protected? | Whether launch requests from this platform should only be accepted if the same GUID value is passed |
+| Debug Mode? | Whether debug-level logging should be enabled for connections using this platform |
 
 Click the **Update platform** button to save these changes.
 
