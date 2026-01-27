@@ -46,6 +46,7 @@ Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Deve
 
 It should not be necessary to edit most of the fields for a platform. The Dynamic Registration process should setup most of the values you need, but there are two fields that require attention.
 
+### Required Edits
 You will need to ensure that the "Enabled" checkbox is checked for SLAM to work on the platform.
 
 In the Properties text area, you will need to add the following values:
@@ -60,7 +61,8 @@ In the Properties text area, you will need to add the following values:
 
 `api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
 
-This table describes the other available fields.
+### Other Fields
+This table describes the other available fields. Again, you will probably not need to update any of these values in most scenarios.
 
 | Name | Description |
 |------|-------------|
