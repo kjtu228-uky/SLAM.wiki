@@ -60,6 +60,19 @@ In the Properties text area, you will need to add the following values:
 
 `api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
 
+This table describes the other available fields.
+
+| Name | Description | Required? | Default Value |
+|------|-------------|-----------|---------------|
+| Platform ID | The platform's Platform ID | No | None |
+| Client ID | The platform's Client ID | No | None |
+| Deployment ID| The platform's Deployment ID | No | None |
+| Authorization server ID | The platform's ID to use when making requests to its Authorization server | No | None |
+| Authentication request URL | The platform's Authentication request endpoint | No | None |
+| Access token URL | The platform's Access Token service endpoint | No | None |
+| Public key | The platform's public key in PEM format | No | None |
+| JSON webkey URL (jku) | The platform's endpoint for retrieving its public keys | No | None |
+
 Click the **Update platform** button to save these changes.
 
 ## SLAM User in Canvas
