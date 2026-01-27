@@ -80,7 +80,7 @@ This table describes the other available fields. Again, you will probably not ne
 | Protected? | Whether launch requests from this platform should only be accepted if the same GUID value is passed |
 | Debug Mode? | Whether debug-level logging should be enabled for connections using this platform |
 
-Click the **Update platform** button to save these changes.
+Click the **Update platform** button to save changes.
 
 ## SLAM User in Canvas
 
