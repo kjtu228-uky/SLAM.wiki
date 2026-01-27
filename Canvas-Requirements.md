@@ -42,7 +42,7 @@ Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
 
 Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Developer Key added in Canvas and click the pencil icon on the right to edit the entry.
 
-<img width="1561" height="1030" alt="SLAM Platform Admin page - Editing" src="https://github.com/user-attachments/assets/8fbc1e60-6454-41ef-83ff-20842f5d4778" />
+<img alt="A screenshot of the SLAM Platform Admin page" src="https://github.com/user-attachments/assets/8fbc1e60-6454-41ef-83ff-20842f5d4778" />
 
 It should not be necessary to edit most of the fields for a platform. The Dynamic Registration process should setup most of the values you need, but there are two fields that require attention.
 
