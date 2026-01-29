@@ -5,6 +5,4 @@
     - Configuration
     - Restrict access
 * [Canvas Setup](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements)
-* [Manage Platforms](https://github.com/kjtu228-uky/SLAM/wiki/Manage-Platforms)
-    - Manage tool consumers
-    - Dynamic Registration
+* [Manage LTI Tools](https://github.com/kjtu228-uky/SLAM/wiki/Manage-LTI-Tools)
