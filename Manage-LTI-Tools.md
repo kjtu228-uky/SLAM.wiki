@@ -26,6 +26,7 @@ This information will be displayed to the instructor beneath the tool's name. It
 
 ### User Notice
 The User Notice is displayed to the instructor after a tool is enabled, and the instructor will have an option to confirm or cancel the addition of the tool in their course. This text can include the following tag.
+
 `[DEPLOYMENT_ID]` - This is the deployment ID associated with the tool, should a tool publisher need this information to fully enable the tool.
 
 Complex email links can be crafted to automatically compose a detailed email message to a publisher, making it easy for instructors to send the correct information. Here is an example.
