@@ -18,6 +18,9 @@ The bottom part of the page will display the list of all LTI Registrations that 
 ## Tool Configuration
 The Tool Configuration page lets you configure how SLAM treats the tool. You cannot use this page to configure the tool settings within Canvas. After making changes to any of the details, be sure to click the _Update_ button to save the changes. Clicking the _Cancel_ button will reload the saved configuration. Click the gear icon in the top right corner to return to the Tools Admin page with the list of tools.
 
+<img alt="SLAM Tool Editor page" src="https://github.com/user-attachments/assets/805e878d-5281-42a6-8b10-ed4f3c3f3808" />
+
+
 ### Visible
 The **Visible** toggle is what determines whether instructors will be able to see this tool in SLAM and add it to their course. If the toggle is on, the tool will be visible for instructors to turn on.
 
