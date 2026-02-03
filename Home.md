@@ -4,7 +4,7 @@
     - [Database tables](https://github.com/kjtu228-uky/SLAM/wiki/Installation#database-tables)
     - [Configuration](https://github.com/kjtu228-uky/SLAM/wiki/Installation#configuration)
     - [Restrict access](https://github.com/kjtu228-uky/SLAM/wiki/Installation#restrict-access)
-* [Canvas Setup](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements)
+* [Canvas Setup](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Setup)
     - [Dynamic Registration](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#dynamic-registration-in-canvas)
     - [API Key](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#api-key)
     - [Enable and Configure the Platform](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#enable-and-configure-the-platform)
