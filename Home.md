@@ -1,8 +1,14 @@
 * [System requirements](https://github.com/kjtu228-uky/SLAM/wiki/System-Requirements)
 * [Installation](https://github.com/kjtu228-uky/SLAM/wiki/Installation)
-    - PHP source files
-    - Database tables
-    - Configuration
-    - Restrict access
+    - [PHP source files] (https://github.com/kjtu228-uky/SLAM/wiki/Installation#php-source-files)
+    - [Database tables] (https://github.com/kjtu228-uky/SLAM/wiki/Installation#database-tables)
+    - [Configuration] (https://github.com/kjtu228-uky/SLAM/wiki/Installation#configuration)
+    - [Restrict access] (https://github.com/kjtu228-uky/SLAM/wiki/Installation#restrict-access)
 * [Canvas Setup](https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements)
+    - [Dynamic Registration] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#dynamic-registration-in-canvas)
+    - [API Key] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#api-key)
+    - [Enable and Configure the Platform] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#enable-and-configure-the-platform)
+        - [Required Edits] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#required-edits)
+        - [Other Fields] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#other-fields)
+    - [SLAM User in Canvas] (https://github.com/kjtu228-uky/SLAM/wiki/Canvas-Requirements#slam-user-in-canvas)
 * [Manage LTI Tools](https://github.com/kjtu228-uky/SLAM/wiki/Manage-LTI-Tools)
