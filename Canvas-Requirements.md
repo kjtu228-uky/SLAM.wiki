@@ -96,10 +96,10 @@ SLAM requires a user account in Canvas that can add and remove LTI apps from cou
     1. Navigate to Permissions &rarr; Account Roles
     2. Add a role **LTI App Manager**
     3. Select the following permissions:
-        * Manage LTI (not sure this is correct for the new A&amp;E feature)
+        * LTI Registrations - Manage
 3. Add SLAM as an Account Admin
     1. Navigate to Settings &rarr; Admins
-    2. Add the SLAM user with the SLAM Role
+    2. Add the SLAM user with the **LTI App Manager** Role
 4. Act as the SLAM user (or login with the user defined by `api_user_id`) and Authorize SLAM
     1. Navigate to a test or development course and enable SLAM in the course Navigation
     2. Select SLAM from the course menu
