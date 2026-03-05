@@ -97,12 +97,25 @@ SLAM requires a user account in Canvas that can add and remove LTI apps from cou
     2. Add a role **LTI App Manager**
     3. Select the following permissions:
         * LTI Registrations - Manage
-3. Add SLAM as an Account Admin
+3. Add SLAM user as an Account Admin
     1. Navigate to Settings &rarr; Admins
     2. Add the SLAM user with the **LTI App Manager** Role
-4. Act as the SLAM user (or login with the user defined by `api_user_id`) and Authorize SLAM
-    1. Navigate to a test or development course and enable SLAM in the course Navigation
+4. Add the SLAM user to a (test or development) course as a Teacher
+    1. Navigate to the course
+    2. Select **People** from the course menu
+    3. Click **+ People**
+    4. Find the SLAM user and select the Teacher role, then click **Next**
+    5. Click **Add Users**
+5. Act as the SLAM user (or login with the user defined by `api_user_id`) and Authorize SLAM
+    1. Navigate to the course in which the SLAM user is a Teacher and enable SLAM in the course Navigation
     2. Select SLAM from the course menu
     3. Click Authorize
+    4. __Optional:__ Click the gear icon in the top right corner
+    5. __Optional:__ Add additional LTI Tool Admins (by login ID)
+6. Remove SLAM user from the course
+    1. Stop acting as the SLAM user
+    2. Return to the course People menu
+    3. Click the kabob (vertical ellipsis) to the right of the SLAM user
+    4. Select **Remove From Course** and click OK
 
-Once the above steps have been completed, any of the accounts defined by the `tool_admins` setting in the previous section can configure the LTI tools to be managed by SLAM.
+Once the above steps have been completed, any of the accounts defined by the `tool_admins` setting in the previous section (or added in Step 5) can configure the LTI tools to be managed by SLAM.
