@@ -6,7 +6,7 @@ Users who are defined as Tool Admins can access the admin pages by clicking on t
 
 The gear/settings icon will navigate to the Tools Admin page.
 
-<img alt="SLAM Tool Admin Platform Settings" src="https://github.com/user-attachments/assets/fef668af-1ebe-40c1-af5f-bcfb6de449c9" />
+<img alt="SLAM Tool Admin Platform Settings" src="https://github.com/user-attachments/assets/e21e7d13-2b16-40ef-8769-3724f70451d3" />
 
 ### Tool Admins
 Existing tool admins (including the API user) can add and remove other tool admins by their login ID. Type the login ID followed by tab, space, or Enter. Click the _Update_ button to save changes.
