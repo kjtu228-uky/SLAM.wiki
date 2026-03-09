@@ -8,6 +8,8 @@ The gear/settings icon will navigate to the Tools Admin page.
 
 <img alt="SLAM Tool Admin Platform Settings" src="https://github.com/user-attachments/assets/e21e7d13-2b16-40ef-8769-3724f70451d3" />
 
+As you navigate the admin pages, you will be able to return to SLAM using the breadcrumbs at the top of the page. If you make changes in this page, the _Update_ button will be enabled and you will see a notification that there are unsaved changes.
+
 ### Tool Admins
 Existing tool admins (including the API user) can add and remove other tool admins by their login ID. Type the login ID followed by tab, space, or Enter. Click the _Update_ button to save changes.
 
