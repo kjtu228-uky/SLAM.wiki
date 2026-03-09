@@ -49,9 +49,9 @@ Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
 
 Navigate to <app_path>/admin. Locate the Client ID corresponding to the LTI Developer Key added in Canvas and click the pencil icon on the right to edit the entry.
 
-<img alt="A screenshot of the SLAM Platform Admin page" src="https://github.com/user-attachments/assets/8fbc1e60-6454-41ef-83ff-20842f5d4778" />
+<img alt="A screenshot of the SLAM Platform Admin page" src="https://github.com/user-attachments/assets/d68d8bd8-efc9-468c-9abf-6fdde977d0dd" />
 
-It should not be necessary to edit most of the fields for a platform. The Dynamic Registration process should setup most of the values you need, but there are two fields that require attention.
+The Dynamic Registration process should setup most of the values you need, but there are two fields that require attention.
 
 ### Required Edits
 You will need to ensure that the "Enabled" checkbox is checked for SLAM to work on the platform.
@@ -67,6 +67,8 @@ In the Properties text area, you will need to add the following values:
 `api_client_id=<Client ID from Canvas for SLAM 1.3 API>`
 
 `api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
+
+It is possible for the tool_admins value to be modified by an existing tools_admin for the platform (such as the API user defined above and created in a later section). The api_user_id is the only one that can be used to authorize the app for the SLAM API and request a token.
 
 ### Other Fields
 This table describes the other available fields. Again, you will probably not need to update any of these values in most scenarios.
