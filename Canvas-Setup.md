@@ -34,7 +34,14 @@ SLAM uses the Canvas API to makes changes to the availability of LTI apps within
 
 `Enforce Scopes: Enabled`
 
-Search for "lti" and click the checkbox next to "LTI Registrations". (Note: probably need others, and fewer specific ones from this group, but this is a starting point)
+Search for "lti" and locate the following:
+* GET | /api/v1/accounts/:account_id/lti_registrations
+* GET | /api/v1/accounts/:account_id/lti_registrations/:id
+* GET | /api/v1/accounts/:account_id/lti_registrations/:id/controls
+* POST | /api/v1/accounts/:account_id/lti_registrations/:id/controls
+* DELETE | /api/v1/accounts/:account_id/lti_registrations/:id/controls/:id
+
+Note: As of March 9, 2026, the "controls" endpoints are not yet available to select when enforcing scopes. SLAM is still in development with limited testing, so for now it should only be used in your beta or test environment with Enforce Scopes disabled.
 
 Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
 
