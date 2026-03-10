@@ -22,13 +22,12 @@ The bottom part of the page will display the list of all LTI Registrations that 
 Note that you cannot modify the configurations of the apps themselves within SLAM; you must do that from the regular Canvas Admin Apps menu.
 
 ## Tool Configuration
-The Tool Configuration page lets you configure how SLAM treats the tool. You cannot use this page to configure the tool settings within Canvas. After making changes to any of the details, be sure to click the _Update_ button to save the changes. Clicking the _Cancel_ button will reload the saved configuration. Click the gear icon in the top right corner to return to the Tools Admin page with the list of tools.
+The Tool Configuration page lets you configure SLAM-specific options for the tool. After making changes to any of the details, SLAM will display a message there are unsaved changes. Be sure to click the _Update_ button to save changes. Clicking the _Cancel_ button will discard changes and return to the Tools Admin page. You can also return to the Tools Admin page using the breadcrumbs at the top of the page.
 
-<img alt="SLAM Tool Editor page" src="https://github.com/user-attachments/assets/805e878d-5281-42a6-8b10-ed4f3c3f3808" />
-
+<img alt="SLAM Tool Editor page" src="https://github.com/user-attachments/assets/d24a5d30-4d4c-4b56-9934-b7352cf799fa" />
 
 ### Visible
-The **Visible** toggle is what determines whether instructors will be able to see this tool in SLAM and add it to their course. If the toggle is on, the tool will be visible for instructors to turn on.
+The **Visible** toggle is what determines whether Teachers will be able to use SLAM to add this tool to their course. If the **Visible** toggle is on, the tool will be visible to Teachers.
 
 ### Support Info
 This information will be displayed to the instructor beneath the tool's name. It can include general information about how the instructor should get support for this tool. It can include links to the tool publisher's support page(s), or even just clarify that your institution is not responsible for support.
