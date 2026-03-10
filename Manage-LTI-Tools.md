@@ -24,7 +24,7 @@ Note that you cannot modify the configurations of the apps themselves within SLA
 ## Tool Configuration
 The Tool Configuration page lets you configure SLAM-specific options for the tool. After making changes to any of the details, SLAM will display a message there are unsaved changes. Be sure to click the _Update_ button to save changes. Clicking the _Cancel_ button will discard changes and return to the Tools Admin page. You can also return to the Tools Admin page using the breadcrumbs at the top of the page.
 
-<img alt="SLAM Tool Editor page" src="https://github.com/user-attachments/assets/d24a5d30-4d4c-4b56-9934-b7352cf799fa" />
+<img alt="SLAM Tool Editor page" src="https://github.com/user-attachments/assets/c9710e09-b235-4138-a129-06fe939450a1" />
 
 ### Visible
 The **Visible** toggle is what determines whether Teachers will be able to use SLAM to add this tool to their course. If the **Visible** toggle is on, the tool will be visible to Teachers.
