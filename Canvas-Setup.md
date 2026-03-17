@@ -37,13 +37,38 @@ SLAM uses the Canvas API to makes changes to the availability of LTI apps within
 Search for "lti" and locate the following:
 * GET | /api/v1/accounts/:account_id/lti_registrations
 * GET | /api/v1/accounts/:account_id/lti_registrations/:id
-* GET | /api/v1/accounts/:account_id/lti_registrations/:id/controls
-* POST | /api/v1/accounts/:account_id/lti_registrations/:id/controls
-* DELETE | /api/v1/accounts/:account_id/lti_registrations/:id/controls/:id
+* GET | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls
+* POST | /api/v1/accounts/:current_account_id/lti_registrations/:registration_id/controls
+* DELETE | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls/:id
 
 Note: As of March 9, 2026, the "controls" endpoints are not yet available to select when enforcing scopes. SLAM is still in development with limited testing, so for now it should only be used in your beta or test environment with Enforce Scopes disabled.
 
 Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
+
+## SLAM User in Canvas
+
+SLAM requires a user account in Canvas that can add and remove LTI apps from courses. It is **strongly** recommended that you create a specific user and role for LTI management, but it is possible to use any account that has the necessary permissions. Just be sure that the user account specified in the `api_user_id` is the one completing the Authorization steps further down the page.
+
+1. Create the SLAM user
+    1. As a Canvas Admin, navigate to **People** section of the root account
+    2. Click +People to add a new user
+        * Full Name: **Self-service LTI App Manager**
+        * Configure the user's Login, Email, and SIS ID
+        * Notification of account creation is optional
+2. Create the SLAM Role
+    1. Navigate to Permissions &rarr; Account Roles
+    2. Add a role **LTI App Manager**
+    3. Select the following permissions:
+        * LTI Registrations - Manage
+3. Add SLAM user as an Account Admin
+    1. Navigate to Settings &rarr; Admins
+    2. Add the SLAM user with the **LTI App Manager** Role
+4. Add the SLAM user to a (test or development) course as a Teacher
+    1. Navigate to the course
+    2. Select **People** from the course menu
+    3. Click **+ People**
+    4. Find the SLAM user and select the Teacher role, then click **Next**
+    5. Click **Add Users**
 
 ## Enable and configure the platform ##
 
@@ -62,7 +87,7 @@ In the Properties text area, you will need to add the following values:
 
 `api_url=<URL to your Canvas instance>`
 
-`api_user_id=<Canvas login for the API user - see next section>`
+`api_user_id=<Canvas login for the API user defined in the previous section>`
 
 `api_client_id=<Client ID from Canvas for SLAM 1.3 API>`
 
@@ -91,37 +116,15 @@ This table describes the other available fields. Again, you will probably not ne
 
 Click the **Update platform** button to save changes.
 
-## SLAM User in Canvas
+## Authorize the API Key ##
 
-SLAM requires a user account in Canvas that can add and remove LTI apps from courses. It is **strongly** recommended that you create a specific user and role for LTI management, but it is possible to use any account that has the necessary permissions. Just be sure that the user account specified in the `api_user_id` in the previous section is the user that is completing step 4 below.
-
-1. Create the SLAM user
-    1. As a Canvas Admin, navigate to **People **section of the root account
-    2. Click +People to add a new user
-        * Full Name: **Self-service LTI App Manager**
-        * Configure the user's Login, Email, and SIS ID
-        * Notification of account creation is optional
-2. Create the SLAM Role
-    1. Navigate to Permissions &rarr; Account Roles
-    2. Add a role **LTI App Manager**
-    3. Select the following permissions:
-        * LTI Registrations - Manage
-3. Add SLAM user as an Account Admin
-    1. Navigate to Settings &rarr; Admins
-    2. Add the SLAM user with the **LTI App Manager** Role
-4. Add the SLAM user to a (test or development) course as a Teacher
-    1. Navigate to the course
-    2. Select **People** from the course menu
-    3. Click **+ People**
-    4. Find the SLAM user and select the Teacher role, then click **Next**
-    5. Click **Add Users**
-5. Act as the SLAM user (or login with the user defined by `api_user_id`) and Authorize SLAM
+1. Act as the SLAM user (or login with the user defined by `api_user_id`) and Authorize SLAM
     1. Navigate to the course in which the SLAM user is a Teacher and enable SLAM in the course Navigation
     2. Select SLAM from the course menu
     3. Click Authorize
     4. __Optional:__ Click the gear icon in the top right corner
     5. __Optional:__ Add additional LTI Tool Admins (by login ID)
-6. Remove SLAM user from the course
+2. Remove SLAM user from the course
     1. Stop acting as the SLAM user
     2. Return to the course People menu
     3. Click the kabob (vertical ellipsis) to the right of the SLAM user
