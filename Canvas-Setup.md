@@ -41,7 +41,7 @@ Search for "lti" and locate the following:
 * POST | /api/v1/accounts/:current_account_id/lti_registrations/:registration_id/controls
 * DELETE | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls/:id
 
-Note: As of March 9, 2026, the "controls" endpoints are not yet available to select when enforcing scopes. SLAM is still in development with limited testing, so for now it should only be used in your beta or test environment with Enforce Scopes disabled.
+Note: As of March 17, 2026, the "controls" endpoints are only available to select when enforcing scopes in your beta instance of Canvas. SLAM is still in development with limited testing in the beta environment.
 
 Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
 
