@@ -41,7 +41,11 @@ Search for "lti" and locate the following:
 * POST | /api/v1/accounts/:current_account_id/lti_registrations/:registration_id/controls
 * DELETE | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls/:id
 
-Click **Save**. Click the toggle to enable the State for the SLAM 1.3 API key.
+Click **Save**.
+
+Copy the API Key secret before clicking **Close**.
+
+Click the toggle to enable the State for the SLAM 1.3 API key.
 
 ## SLAM User in Canvas
 
