@@ -93,7 +93,7 @@ In the Properties text area, you will need to add the following values:
 
 `api_client_id=<Client ID from Canvas for SLAM 1.3 API>`
 
-`api_client_secret=<Secret displayed when clicking Show Key for SLAM 1.3 API>`
+`api_client_secret=<Secret copied when creating the API key above>`
 
 It is possible for the tool_admins value to be modified by an existing tools_admin for the platform (such as the API user defined above and created in a later section). The api_user_id is the only one that can be used to authorize the app for the SLAM API and request a token.
 
