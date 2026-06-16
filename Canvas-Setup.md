@@ -34,9 +34,11 @@ SLAM uses the Canvas API to makes changes to the availability of LTI apps within
 
 `Enforce Scopes: Enabled`
 
-Search for "lti" and locate the following:
+### LTI Registrations
 * GET | /api/v1/accounts/:account_id/lti_registrations
 * GET | /api/v1/accounts/:account_id/lti_registrations/:id
+
+### LTI ContextControls
 * GET | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls
 * POST | /api/v1/accounts/:current_account_id/lti_registrations/:registration_id/controls
 * DELETE | /api/v1/accounts/:account_id/lti_registrations/:registration_id/controls/:id
