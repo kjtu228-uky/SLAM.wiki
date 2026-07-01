@@ -99,6 +99,8 @@ In the Properties text area, you will need to add the following values:
 
 It is possible for the tool_admins value to be modified by an existing tools_admin for the platform (such as the API user defined above and created in a later section). The api_user_id is the only one that can be used to authorize the app for the SLAM API and request a token.
 
+The api_client_secret will be encrypted following the successful launch and authorization process. The generated tokens are also encrypted. If the api_client_secret needs to be changed, simply put the new unencrypted secret in the api_client_secret and it will get encrypted on the next launch and authorization.
+
 ### Other Fields
 This table describes the other available fields. Again, you will probably not need to update any of these values in most scenarios.
 
