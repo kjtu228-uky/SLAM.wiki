@@ -33,8 +33,10 @@ Most of the app-specific settings can be left at their default values, but the f
 * `KID` - This should be a random character string. In Linux you could use `pwgen 16` to get a list of random 16-character strings. Choose one.
 * `PRIVATE_KEY` - Instructions for generating an RSA private key in Linux and Windows can be found in the _config-dist.php_ file.
 
-### API Scopes
-It is highly recommended to enforce scopes in Canvas, but as of February 2, 2026 some of the endpoints used by SLAM are not available in the admin UI in Canvas.
+### Canvas API Settings
+It is highly recommended to enforce scopes in Canvas. You should not need to adjust the API scope settings; they are here for your review and possible future requirements.
+
+* `API_KEY` - This is a key of length SODIUM_CRYPTO_AEAD_XCHACHA20POLY1305_IETF_KEYBYTES (32 bytes) that is used to encrypt/decrypt the api_client_secret value and all tokens generated using the api_client_secret.
 
 ### Dynamic Registration Settings
 * `AUTO_ENABLE` - You can automatically enable platforms following Dynamic Registration, but this is not recommended.
