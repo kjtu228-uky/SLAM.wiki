@@ -36,7 +36,7 @@ Most of the app-specific settings can be left at their default values, but the f
 ### Canvas API Settings
 It is highly recommended to enforce scopes in Canvas. You should not need to adjust the API scope settings; they are here for your review and possible future requirements.
 
-* `API_KEY` - This is a key of length SODIUM_CRYPTO_AEAD_XCHACHA20POLY1305_IETF_KEYBYTES (32 bytes) that is used to encrypt/decrypt the api_client_secret value and all tokens generated using the api_client_secret.
+* `API_KEY` - This is a key of length SODIUM_CRYPTO_AEAD_XCHACHA20POLY1305_IETF_KEYBYTES (32 bytes) that is used to encrypt/decrypt the api_client_secret value and all tokens generated using the api_client_secret, which are stored in the platform settings.
 
 ### Dynamic Registration Settings
 * `AUTO_ENABLE` - You can automatically enable platforms following Dynamic Registration, but this is not recommended.
